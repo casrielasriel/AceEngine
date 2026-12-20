@@ -16,8 +16,8 @@ Currently, there is absolutely nothing done. The features I'm planning, however,
 
 - [x] Add needed rooms
 - [ ] Create title screen
-- [ ] Add sprites and animations
-- [ ] Add music and sound effects
+- [X] Add sprites and animations
+- [X] Add music and sound effects
 - [ ] Implement dialogue system
 - [ ] Implement evidence system
 - [ ] Implement trial system
