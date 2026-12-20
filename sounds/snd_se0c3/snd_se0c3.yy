@@ -1,4 +1,7 @@
 {
+  "resourceType": "GMSound",
+  "resourceVersion": "1.0",
+  "name": "snd_se0c3",
   "conversionMode": 0,
   "compression": 1,
   "volume": 1.0,
@@ -9,16 +12,12 @@
   "bitDepth": 1,
   "audioGroupId": {
     "name": "audiogroup_default",
-    "path": "audiogroups/audiogroup_default"
+    "path": "audiogroups/audiogroup_default",
   },
   "soundFile": "snd_se0c3.wav",
-  "duration": 5.996167800453515,
+  "duration": 5.996168,
   "parent": {
     "name": "SFX",
-    "path": "folders/Sounds/SFX.yy"
+    "path": "folders/Sounds/SFX.yy",
   },
-  "resourceVersion": "1.0",
-  "name": "snd_se0c3",
-  "tags": [],
-  "resourceType": "GMSound"
 }

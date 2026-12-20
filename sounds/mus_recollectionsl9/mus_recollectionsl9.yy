@@ -1,4 +1,7 @@
 {
+  "resourceType": "GMSound",
+  "resourceVersion": "1.0",
+  "name": "mus_recollectionsl9",
   "conversionMode": 0,
   "compression": 1,
   "volume": 1.0,
@@ -9,16 +12,12 @@
   "bitDepth": 1,
   "audioGroupId": {
     "name": "audiogroup_default",
-    "path": "audiogroups/audiogroup_default"
+    "path": "audiogroups/audiogroup_default",
   },
   "soundFile": "mus_recollectionsl9.wav",
-  "duration": 83.49308390022675,
+  "duration": 83.49309,
   "parent": {
     "name": "Music",
-    "path": "folders/Sounds/Music.yy"
+    "path": "folders/Sounds/Music.yy",
   },
-  "resourceVersion": "1.0",
-  "name": "mus_recollectionsl9",
-  "tags": [],
-  "resourceType": "GMSound"
 }

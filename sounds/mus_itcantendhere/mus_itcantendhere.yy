@@ -1,4 +1,7 @@
 {
+  "resourceType": "GMSound",
+  "resourceVersion": "1.0",
+  "name": "mus_itcantendhere",
   "conversionMode": 0,
   "compression": 1,
   "volume": 1.0,
@@ -9,16 +12,12 @@
   "bitDepth": 1,
   "audioGroupId": {
     "name": "audiogroup_default",
-    "path": "audiogroups/audiogroup_default"
+    "path": "audiogroups/audiogroup_default",
   },
   "soundFile": "mus_itcantendhere.wav",
-  "duration": 3.995691609977324,
+  "duration": 3.995692,
   "parent": {
     "name": "Music",
-    "path": "folders/Sounds/Music.yy"
+    "path": "folders/Sounds/Music.yy",
   },
-  "resourceVersion": "1.0",
-  "name": "mus_itcantendhere",
-  "tags": [],
-  "resourceType": "GMSound"
 }
