@@ -12,7 +12,7 @@
 
 This is a *work in progress* engine aiming to allow users to create Ace Attorney cases in GameMaker, play them, and share them online.
 
-Currently, there is absolutely nothing done. The features I'm planning, however, are:
+## Roadmap
 
 - [x] Add needed rooms
 - [X] Create title screen
@@ -31,5 +31,10 @@ Currently, there is absolutely nothing done. The features I'm planning, however,
 - [ ] Release v1.0
 
 This is all I have planned, it's pretty much a *Super Mario Maker* esque Ace Attorney case maker, where you can create full fledged cases with investigations and trials, play them, and also share then across an online database.
+
+Currently, only the sprites for PWAA 1 are imported. In the future, I will import sprites from Justice for All, Trials and Tribulations, and Apollo Justice.
+
+## DISCLAIMER
+All assets and audio derived from *Phoenix Wright: Ace Attorney* are property of CAPCOM. *Phoenix Wright: Ace Attorney* is owned by CAPCOM.
 
 
