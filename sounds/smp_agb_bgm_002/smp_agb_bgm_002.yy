@@ -1,4 +1,7 @@
 {
+  "resourceType": "GMSound",
+  "resourceVersion": "1.0",
+  "name": "smp_agb_bgm_002",
   "conversionMode": 0,
   "compression": 1,
   "volume": 1.0,
@@ -9,16 +12,12 @@
   "bitDepth": 1,
   "audioGroupId": {
     "name": "audiogroup_default",
-    "path": "audiogroups/audiogroup_default"
+    "path": "audiogroups/audiogroup_default",
   },
   "soundFile": "smp_agb_bgm_002.wav",
-  "duration": 0.6750380517503806,
+  "duration": 0.675038,
   "parent": {
     "name": "AGB_BGM",
-    "path": "folders/Sounds/Music/Instrument Samples/AGB_BGM.yy"
+    "path": "folders/Sounds/Music/Instrument Samples/AGB_BGM.yy",
   },
-  "resourceVersion": "1.0",
-  "name": "smp_agb_bgm_002",
-  "tags": [],
-  "resourceType": "GMSound"
 }

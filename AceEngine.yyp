@@ -3,6 +3,7 @@
   "resourceVersion": "1.6",
   "name": "AceEngine",
   "resources": [
+    {"id":{"name":"spr_font_dialogue","path":"sprites/spr_font_dialogue/spr_font_dialogue.yy",},"order":0,},
     {"id":{"name":"mus_detentioncenter","path":"sounds/mus_detentioncenter/mus_detentioncenter.yy",},"order":0,},
     {"id":{"name":"mus_gumshoe","path":"sounds/mus_gumshoe/mus_gumshoe.yy",},"order":1,},
     {"id":{"name":"mus_pursuitvariation","path":"sounds/mus_pursuitvariation/mus_pursuitvariation.yy",},"order":2,},
@@ -1489,6 +1490,7 @@
     {"resourceType":"GMFolder","resourceVersion":"1.0","name":"Yanni Yogi","folderPath":"folders/Sprites/Characters/Yanni Yogi.yy","order":30,},
     {"resourceType":"GMFolder","resourceVersion":"1.0","name":"yogiyanni","folderPath":"folders/Sprites/Characters/yogiyanni.yy","order":0,},
     {"resourceType":"GMFolder","resourceVersion":"1.0","name":"Poses","folderPath":"folders/Sprites/Characters/yogiyanni/Poses.yy","order":0,},
+    {"resourceType":"GMFolder","resourceVersion":"1.0","name":"Fonts","folderPath":"folders/Sprites/Fonts.yy","order":3,},
     {"resourceType":"GMFolder","resourceVersion":"1.0","name":"UI","folderPath":"folders/Sprites/UI.yy","order":2,},
     {"resourceType":"GMFolder","resourceVersion":"1.0","name":"Courtroom Overlays","folderPath":"folders/Sprites/UI/Courtroom Overlays.yy","order":0,},
     {"resourceType":"GMFolder","resourceVersion":"1.0","name":"Cursors","folderPath":"folders/Sprites/UI/Cursors.yy","order":1,},

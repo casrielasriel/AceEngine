@@ -1,4 +1,7 @@
 {
+  "resourceType": "GMSound",
+  "resourceVersion": "1.0",
+  "name": "mus_bgm017",
   "conversionMode": 0,
   "compression": 1,
   "volume": 1.0,
@@ -9,16 +12,12 @@
   "bitDepth": 1,
   "audioGroupId": {
     "name": "audiogroup_default",
-    "path": "audiogroups/audiogroup_default"
+    "path": "audiogroups/audiogroup_default",
   },
   "soundFile": "mus_bgm017.wav",
-  "duration": 1.9952380952380953,
+  "duration": 1.995238,
   "parent": {
     "name": "Music",
-    "path": "folders/Sounds/Music.yy"
+    "path": "folders/Sounds/Music.yy",
   },
-  "resourceVersion": "1.0",
-  "name": "mus_bgm017",
-  "tags": [],
-  "resourceType": "GMSound"
 }
