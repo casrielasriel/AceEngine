@@ -15,10 +15,10 @@ This is a *work in progress* engine aiming to allow users to create Ace Attorney
 Currently, there is absolutely nothing done. The features I'm planning, however, are:
 
 - [x] Add needed rooms
-- [ ] Create title screen
+- [X] Create title screen
 - [X] Add sprites and animations
 - [X] Add music and sound effects
-- [ ] Implement dialogue system
+- [X] Implement dialogue system
 - [ ] Implement evidence system
 - [ ] Implement trial system
 - [ ] Implement investigation system
